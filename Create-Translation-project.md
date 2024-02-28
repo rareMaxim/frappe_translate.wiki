@@ -9,3 +9,6 @@
 ### 3.4. Migrate .csv to .po file (Step 2) - click for update .po file from lang.csv file
 ## [4. Update translation](https://github.com/rareMaxim/frappe_translate/wiki/Update-translations) - click for details
 ## 5. Click "Compile translation" for build translations
+![image](https://github.com/rareMaxim/frappe_translate/assets/4525776/8f88fc6d-bd1b-4667-b24c-e17b4d00653c)
+![image](https://github.com/rareMaxim/frappe_translate/assets/4525776/dad331ff-52f7-4042-b1a6-633171c323ef)
+
