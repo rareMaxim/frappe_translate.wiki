@@ -7,5 +7,5 @@
 ### 3.2. New .po file (Step 2) - click if lang.po file is not created
 ### 3.3. Update .po file (Step 2) - click for update .po file from main.pot file
 ### 3.4. Migrate .csv to .po file (Step 2) - click for update .po file from lang.csv file
-## 4. Update translation
+## [4. Update translation](https://github.com/rareMaxim/frappe_translate/wiki/Update-translations) - click for details
 ## 5. Click "Compile translation" for build translations
